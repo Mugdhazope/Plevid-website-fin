@@ -18,7 +18,7 @@ export default function LandingPage() {
         </div>
         <h2>Over 20 collections of curated lighting</h2>
         <h1>Elevating Spaces</h1>
-        <img src={homepageImages.page2} alt="Architectural lighting installation" />
+        <img src={homepageImages.page2} alt="Architectural lighting installation" loading="lazy" decoding="async" />
         <div id="line"></div>
       </div>
       <div id="page3">
@@ -127,9 +127,9 @@ export default function LandingPage() {
         </div>
       </div>
       <div id="page9">
-        <img id="ig91" data-scroll data-scroll-speed="5" src={homepageImages.page9.one} alt="" />
-        <img id="ig92" data-scroll data-scroll-speed="4" src={homepageImages.page9.two} alt="" />
-        <img id="ig93" data-scroll data-scroll-speed="4" src={homepageImages.page9.three} alt="" />
+        <img id="ig91" src={homepageImages.page9.one} alt="" loading="lazy" decoding="async" />
+        <img id="ig92" src={homepageImages.page9.two} alt="" loading="lazy" decoding="async" />
+        <img id="ig93" src={homepageImages.page9.three} alt="" loading="lazy" decoding="async" />
         <div>
           <div className="over"></div>
           <h1>Plevid®</h1>

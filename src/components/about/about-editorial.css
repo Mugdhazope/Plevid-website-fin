@@ -56,6 +56,7 @@
   margin: 0 auto;
   height: 62vh;
   min-height: 420px;
+  overflow: hidden;
 }
 
 @media (min-width: 768px) {
@@ -71,9 +72,9 @@
 }
 
 .about__hero-figure--left {
-  left: calc(50% - min(46vw, 170px) - 90px - 40px);
+  left: clamp(8px, 4vw, 48px);
   top: 16%;
-  width: 90px;
+  width: clamp(72px, 18vw, 120px);
   aspect-ratio: 3 / 4;
 }
 
@@ -91,47 +92,47 @@
 }
 
 .about__hero-figure--right {
-  right: calc(50% - min(46vw, 170px) - 90px - 40px);
+  right: clamp(8px, 4vw, 48px);
   top: 50%;
-  width: 90px;
+  width: clamp(72px, 18vw, 120px);
   aspect-ratio: 3 / 4;
 }
 
 @media (min-width: 640px) and (max-width: 767px) {
   .about__hero-figure--left,
   .about__hero-figure--right {
-    width: 150px;
+    width: clamp(120px, 22vw, 160px);
   }
 
   .about__hero-figure--center {
-    width: min(88vw, 560px);
+    width: min(72vw, 480px);
   }
 
   .about__hero-figure--left {
-    left: calc(50% - min(44vw, 280px) - 150px - 64px);
+    left: clamp(12px, 3vw, 40px);
   }
 
   .about__hero-figure--right {
-    right: calc(50% - min(44vw, 280px) - 150px - 64px);
+    right: clamp(12px, 3vw, 40px);
   }
 }
 
 @media (min-width: 768px) {
   .about__hero-figure--left {
     top: 3%;
-    width: 260px;
-    left: calc(50% - min(39vw, 450px) - 260px - 96px);
+    width: clamp(160px, 18vw, 260px);
+    left: clamp(16px, calc(50% - min(39vw, 450px) - 260px - 48px), 12vw);
   }
 
   .about__hero-figure--center {
     top: 12%;
-    width: min(78vw, 900px);
+    width: min(68vw, 820px);
   }
 
   .about__hero-figure--right {
     top: 45%;
-    width: 260px;
-    right: calc(50% - min(39vw, 450px) - 260px - 96px);
+    width: clamp(160px, 18vw, 260px);
+    right: clamp(16px, calc(50% - min(39vw, 450px) - 260px - 48px), 12vw);
   }
 }
 
@@ -1085,21 +1086,33 @@
   }
 
   .about__hero-stage {
-    height: auto;
-    min-height: 280px;
+    height: 52vh;
+    min-height: 320px;
+    max-height: 420px;
   }
 
   .about__hero-figure--left,
   .about__hero-figure--right {
-    display: none;
+    display: block;
+    width: 32vw;
+    max-width: 120px;
+  }
+
+  .about__hero-figure--left {
+    left: 2%;
+    top: 12%;
+  }
+
+  .about__hero-figure--right {
+    right: 2%;
+    top: 48%;
   }
 
   .about__hero-figure--center {
-    position: relative;
-    left: auto;
-    top: auto;
-    width: min(92vw, 360px);
-    margin: 0 auto;
+    left: 50%;
+    top: 18%;
+    width: min(74vw, 300px);
+    z-index: 3;
   }
 
   .about__hero-title {

@@ -1,53 +1,49 @@
-const base = '/Revised%20Home%20Page%20Images';
+const base = '/optimized/home';
 
-/** Encode a filename so spaces and special chars work in src and CSS url(). */
+/** Optimized WebP homepage assets (originals kept under Revised Home Page Images). */
 function img(name) {
-  return `${base}/${encodeURIComponent(name)}`;
+  return `${base}/${name}`;
 }
 
 const leftHeights = ['h-sm', 'h-lg', 'h-md', 'h-sm', 'h-xl', 'h-md'];
 const rightHeights = ['h-md', 'h-sm', 'h-lg', 'h-sm', 'h-md', 'h-xl'];
 
 /**
- * Homepage assets from public/Revised Home Page Images.
- * Hero columns are paired left↔right to match Home Page REFERENCES.pdf
- * (project grid pairs + product/fixture pairs).
+ * Homepage assets — paired left↔right to match Home Page REFERENCES.pdf.
  */
 export const homepageImages = {
   hero: {
-    // Left / right pairs (top → bottom as in the PDF)
     columnLeft: [
-      img('DJI_20260713192949_0869_D.JPG'), // ping-pong / wavy ceiling lounge
-      img('DJI_20260713194127_0889_D.JPG'), // elevator lobby
-      img('mict 4.png'), // stone wall + water feature lighting
-      img('grand hyatt.jpg.avif'), // steep-roof resort pool night
-      img('DSC09404.jpg'), // cylindrical outdoor fixture
-      img('Copy of DSC09461.jpg'), // bollards overlooking water
+      img('dji-0869.webp'),
+      img('dji-0889.webp'),
+      img('mict-4.webp'),
+      img('grand-hyatt.webp'),
+      img('dsc09404.webp'),
+      img('dsc09461.webp'),
     ],
     columnRight: [
-      img('Dahilas.jpg'), // terrace lounge at dusk
-      img('IMG_9225-HDR.jpg'), // facade vertical strip lights
-      img('DJI_20260713192621_0851_D.JPG'), // undulating ceiling detail
-      img('hp13.png'), // bamboo pavilion arches
-      img('Copy of DSC04381.JPG'), // outdoor spotlight / camera fixture
-      img('Copy of DSC09646.jpg'), // recessed ground light in grate
+      img('dahilas.webp'),
+      img('img-9225.webp'),
+      img('dji-0851.webp'),
+      img('hp13.webp'),
+      img('dsc04381.webp'),
+      img('dsc09646.webp'),
     ],
   },
-  page2: img('Amari Raya.png'),
+  page2: img('amari-raya.webp'),
   page3: {
-    // PDF: 01 craftsmanship (warm residential) · 02 immersive (cool grid facade)
-    residential: img('IMG_9775-HDR.jpg'),
-    commercial: img('IMG_8899-HDR.jpg'),
+    residential: img('img-9775.webp'),
+    commercial: img('img-8899.webp'),
   },
   page5: {
-    collection1: img('Panaroma by S Raheja.jpg'),
-    collection2: img('Monte South.jpg'),
-    collection3: img('IMG_8872-HDR.jpg'),
+    collection1: img('panorama.webp'),
+    collection2: img('monte-south.webp'),
+    collection3: img('img-8872.webp'),
   },
   page9: {
-    one: img('hp14.png'),
-    two: img('Amari Raya.png'),
-    three: img('grand hyatt.jpg.avif'),
+    one: img('hp14.webp'),
+    two: img('amari-raya.webp'),
+    three: img('grand-hyatt.webp'),
   },
 };
 

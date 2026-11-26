@@ -1,10 +1,10 @@
-const aboutBase = '/about-plevid-2';
-const aboutImg = (filename) => `${aboutBase}/${encodeURIComponent(filename)}`;
+const aboutBase = '/optimized/about';
+const aboutImg = (filename) => `${aboutBase}/${filename}`;
 
 export const aboutImages = {
-  heroCenter: aboutImg('Homepage1.png'),
-  heroLeft: aboutImg('IMG_9763-HDR.jpg.jpeg'),
-  heroRight: aboutImg('Homepage 3.png'),
+  heroCenter: aboutImg('hero-center.webp'),
+  heroLeft: aboutImg('hero-left.webp'),
+  heroRight: aboutImg('hero-right.webp'),
   ceoMessage: 'https://selemen.liqium.com/img/bg13.jpg',
 };
 

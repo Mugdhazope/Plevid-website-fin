@@ -8,7 +8,15 @@ function RollColumn({ images, reverse }) {
       <div className={`page1-roll-track${reverse ? ' page1-roll-track--reverse' : ''}`}>
         {track.map((image, index) => (
           <div key={`${image.src}-${index}`} className={`page1-roll-item ${image.h}`}>
-            <img src={image.src} alt="" loading={index < 3 ? 'eager' : 'lazy'} />
+            <img
+              src={image.src}
+              alt=""
+              width={640}
+              height={480}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+              fetchPriority={index === 0 ? 'high' : 'auto'}
+            />
           </div>
         ))}
       </div>

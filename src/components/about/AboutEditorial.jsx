@@ -36,6 +36,7 @@ function HeroImage({
   lite,
   captionAlign = 'left',
   centered = false,
+  priority = false,
 }) {
   const px = lite ? 0 : mouseX * parallaxStrength;
   const py = lite ? 0 : mouseY * parallaxStrength;
@@ -55,7 +56,15 @@ function HeroImage({
       {!lite && <div aria-hidden className={`about__hero-glow ${glowClass}`} />}
       <div aria-hidden className="about__hero-shadow" />
       <div className="about__hero-media">
-        <img src={src} alt={alt} loading="eager" decoding="async" />
+        <img
+          src={src}
+          alt={alt}
+          width={centered ? 1200 : 640}
+          height={centered ? 675 : 850}
+          loading={priority ? 'eager' : 'lazy'}
+          decoding="async"
+          fetchPriority={priority ? 'high' : 'auto'}
+        />
       </div>
     </>
   );
@@ -155,6 +164,7 @@ function HeroImages() {
           reveal={{ delay: 0.25 }}
           lite={false}
           centered
+          priority
         />
         <HeroImage
           src={aboutImages.heroRight}
@@ -218,6 +228,7 @@ function HeroLite() {
           reveal={{ delay: 0.25 }}
           lite
           centered
+          priority
         />
         <HeroImage
           src={aboutImages.heroRight}
