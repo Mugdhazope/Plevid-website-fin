@@ -203,6 +203,20 @@ export function scrollToSection(href) {
   target.scrollIntoView({ behavior: 'smooth' });
 }
 
+/** Jump to top of page — used on route changes. Instant, not smooth. */
+export function scrollToTop() {
+  if (locoScroll) {
+    locoScroll.scrollTo(0, 0, 0);
+  }
+
+  window.scrollTo(0, 0);
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+
+  const main = document.querySelector('#main');
+  if (main) main.scrollTop = 0;
+}
+
 function pgTwo() {
   if (!has('#page2')) return;
 
