@@ -379,18 +379,22 @@ export default function StaggeredMenu({
         })()}
       </div>
       <header className="staggered-menu-header" aria-label="Main navigation header">
-        <div className="sm-logo" aria-label="Logo">
-          <a href={logoLink} className="sm-logo-link" onClick={(e) => handleItemClick(e, logoLink)}>
-            <img
-              src={logoUrl}
-              alt="Plevid"
-              className="sm-logo-img"
-              draggable={false}
-              width={110}
-              height={24}
-            />
-          </a>
-        </div>
+        {logoUrl ? (
+          <div className="sm-logo" aria-label="Logo">
+            <a href={logoLink} className="sm-logo-link" onClick={(e) => handleItemClick(e, logoLink)}>
+              <img
+                src={logoUrl}
+                alt="Plevid"
+                className="sm-logo-img"
+                draggable={false}
+                width={110}
+                height={24}
+              />
+            </a>
+          </div>
+        ) : (
+          <div className="sm-logo" aria-hidden="true" />
+        )}
         <button
           ref={toggleBtnRef}
           className="sm-toggle"

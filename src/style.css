@@ -629,7 +629,9 @@ height: 100%;
     align-items: center;
     justify-content: center;
 }
-#elem2 button{
+#elem2 button,
+#elem2 .page6-consult-btn{
+    display: inline-block;
     padding: 15px 30px;
     border-radius: 50px;
     border: 1px solid rgba(0, 0, 0, 0.2);
@@ -638,6 +640,14 @@ height: 100%;
     font-size: var(--plevid-text-xs);
     font-weight: var(--plevid-weight-medium);
     line-height: var(--plevid-leading-normal);
+    color: #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+#elem2 .page6-consult-btn:hover,
+#elem2 .page6-consult-btn:focus-visible{
+    background-color: var(--plevid-accent, #333333);
     color: #ffffff;
 }
 #line6-h{

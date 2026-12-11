@@ -22,7 +22,7 @@ export default function SiteMenu() {
       socialItems={socialItems}
       displaySocials
       displayItemNumbering
-      logoUrl="/img/PLEVID.svg"
+      logoUrl=""
       logoLink="/"
       menuButtonColor="#000000"
       openMenuButtonColor="#000000"

@@ -114,7 +114,7 @@ export default function LandingPage() {
           <div id="line6-vt"></div>
         </div>
         <div id="elem2">
-          <button>Request Consultation</button>
+          <a href="#contact" className="page6-consult-btn">Request Consultation</a>
           <div id="line6-h"></div>
         </div>
         <div id="elem3">
