@@ -11,7 +11,7 @@ export default function LandingPage() {
       <HeroLanding />
       <div id="page2">
         <div id="down">
-          <h4>© 2025 Plevid</h4>
+          <h4>© 2026 Plevid</h4>
           <h4>Our address: Mumbai, India</h4>
           <div id="line1"></div>
           <div id="line2"></div>

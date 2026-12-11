@@ -48,7 +48,7 @@ export default function HeroLanding() {
           </h1>
         </div>
 
-        <div className="page1-meta page1-meta--br">plevid 2025©</div>
+        <div className="page1-meta page1-meta--br">plevid 2026©</div>
       </div>
 
       <div className="page1-right">
