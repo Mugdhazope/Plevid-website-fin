@@ -5,7 +5,6 @@ export const aboutImages = {
   heroCenter: aboutImg('hero-center.webp'),
   heroLeft: aboutImg('hero-left.webp'),
   heroRight: aboutImg('hero-right.webp'),
-  ceoMessage: 'https://selemen.liqium.com/img/bg13.jpg',
 };
 
 export const ceoMessage = {

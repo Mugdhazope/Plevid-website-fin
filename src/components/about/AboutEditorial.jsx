@@ -17,6 +17,7 @@ import {
   whyPlevid,
   globalPartnerships,
 } from '../../data/aboutPage.js';
+import ceoPortrait from '../../assets/plevud.png';
 import './about-editorial.css';
 
 const EASE = [0.22, 1, 0.36, 1];
@@ -289,9 +290,12 @@ function CeoMessageSection() {
         <Reveal className="about__ceo-media" delay={0.1}>
           <motion.img
             style={{ y: imageY }}
-            src={aboutImages.ceoMessage}
-            alt="Architectural lighting at night"
+            src={ceoPortrait}
+            alt="Plevid"
+            width={1710}
+            height={920}
             loading="lazy"
+            decoding="async"
           />
         </Reveal>
       </div>

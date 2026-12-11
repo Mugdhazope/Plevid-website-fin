@@ -595,9 +595,9 @@
 
 .about__ceo-media img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1710 / 920;
   object-fit: cover;
-  filter: grayscale(0.2);
+  display: block;
 }
 
 .about__glance-title {

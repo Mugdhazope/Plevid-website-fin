@@ -194,12 +194,24 @@ export default function LandingPage() {
       </div>
       <div id="page7">
         <div id="slide7">
-          <h1>Design by Origin4</h1>
-          <h1>Design by Origin4</h1>
+          <h1>
+            Design by{' '}
+            <a href="https://origin4.co" target="_blank" rel="noopener noreferrer">
+              Origin4
+            </a>
+          </h1>
+          <h1>
+            Design by{' '}
+            <a href="https://origin4.co" target="_blank" rel="noopener noreferrer">
+              Origin4
+            </a>
+          </h1>
         </div>
       </div>
       <div id="page8">
-        <img src="/img/plevvv.png" alt="Design by Origin4" />
+        <a href="https://origin4.co" target="_blank" rel="noopener noreferrer" aria-label="Visit Origin4">
+          <img src="/img/plevvv.png" alt="Design by Origin4" />
+        </a>
       </div>
       <Footer />
       </div>

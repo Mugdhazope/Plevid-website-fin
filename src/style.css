@@ -709,9 +709,24 @@ height: 100%;
     animation-timing-function: linear;
     animation-iteration-count: infinite;
 }
+#slide7 h1 a{
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+#slide7 h1 a:hover,
+#slide7 h1 a:focus-visible{
+    color: var(--plevid-accent, #000000);
+}
 #slide7 h1 sup{
     font-size: 5vw;
     font-weight: var(--plevid-weight-black);
+}
+#page8 a{
+    display: block;
+    height: 100%;
+    width: 100%;
+    color: inherit;
 }
 @keyframes slide7 {
     0%{
